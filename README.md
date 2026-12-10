@@ -40,16 +40,16 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/wdyu-3274">
+  <a href="https://github.com/wdyk-3274">
     <img src="https://img.shields.io/badge/github-%40wdyu--3274-679fe4?style=flat&logo=github&logoColor=white" />
   </a>
-  <a href="https://github.com/wdyu-3274?tab=repositories">
+  <a href="https://github.com/wdyk-3274?tab=repositories">
     <img src="https://img.shields.io/badge/repositories-view-679fe4?style=flat&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wdyu-3274&theme=algolia&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=wdyk-3274&theme=algolia&no-frame=true&row=1&column=6" />
 </p>
 
 ---
@@ -59,7 +59,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wdyu-3274">
+  <a href="https://github.com/wdyk-3274">
     <img src="https://img.shields.io/badge/GitHub-679fe4?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-f3dcfb?style=for-the-badge&logoColor=679fe4" />
@@ -72,14 +72,14 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wdyu-3274&show_icons=true&hide_border=true&count_private=true&title_color=679fe4&icon_color=679fe4&text_color=555555&bg_color=ffffff" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wdyu-3274&layout=compact&hide_border=true&title_color=679fe4&text_color=555555&bg_color=ffffff" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=wdyk-3274&show_icons=true&hide_border=true&count_private=true&title_color=679fe4&icon_color=679fe4&text_color=555555&bg_color=ffffff" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wdyk-3274&layout=compact&hide_border=true&title_color=679fe4&text_color=555555&bg_color=ffffff" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=wdyu-3274&hide_border=true&background=ffffff&ring=679fe4&fire=679fe4&currStreakLabel=679fe4&sideLabels=555555&sideNums=555555&dates=999999&currStreakNum=679fe4" width="70%" />
+  <img src="https://streak-stats.demolab.com/?user=wdyk-3274&hide_border=true&background=ffffff&ring=679fe4&fire=679fe4&currStreakLabel=679fe4&sideLabels=555555&sideNums=555555&dates=999999&currStreakNum=679fe4" width="70%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wdyu-3274&hide_border=true&bg_color=ffffff&color=679fe4&line=679fe4&point=f3dcfb&area=true&area_color=f3dcfb" width="90%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wdyk-3274&hide_border=true&bg_color=ffffff&color=679fe4&line=679fe4&point=f3dcfb&area=true&area_color=f3dcfb" width="90%" />
 </p>
