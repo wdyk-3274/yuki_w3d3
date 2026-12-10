@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:679fe4,100:f3dcfb&height=200&section=header&text=Hi%20👋,%20I'm%20Yuki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://img.shields.io/badge/github-%40wdyu--3274-679fe4?style=flat&logo=github&logoColor=white" />👋,%20I'm%20Yuki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 </p>
 
 <p align="center">
@@ -14,8 +14,8 @@
 
 - 通信業界でのカスタマーサポート業務(約半年)を経て、製造業界にて約3年7ヶ月間、製造サポート事務として**品質管理・ISO運用**を担当
 - i-ReporterやAccessを用いた**帳票DX**を推進し、現場ヒアリングと設計調整により担当部署の作業時間を**約30〜40%削減**
-- 実践的なWeb・AI開発を学び、**2026年9月にプログラミングスクールを卒業**
-- 現在はDockerによる環境構築、DB設計、API開発、Next.js・TypeScript等の**モダンエンジニアリング技術**を習得中
+- 2026年9月にプログラミングスクールを卒業し、**インフラエンジニアへ転身**
+- 現在は**SQL・データベース**を中心に、Linux・クラウドなど運用を支える基盤技術を学習中
 
 
 ---
@@ -25,18 +25,17 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-679fe4?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-679fe4?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-679fe4?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-679fe4?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-679fe4?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-679fe4?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-679fe4?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-679fe4?style=for-the-badge&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-679fe4?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-679fe4?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-679fe4?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-679fe4?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-679fe4?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-679fe4?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-679fe4?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-679fe4?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-679fe4?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-679fe4?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-679fe4?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-679fe4?style=for-the-badge&logo=prisma&logoColor=white" />
 </p>
 
 ---
